@@ -1,0 +1,342 @@
+{
+  "nav": {
+    "logo": "Lumen Beauty",
+    "links": [
+      {
+        "label": "Anasayfa",
+        "href": "/"
+      },
+      {
+        "label": "Hakkımızda",
+        "href": "/hakkimizda"
+      },
+      {
+        "label": "İletişim",
+        "href": "/iletisim"
+      }
+    ],
+    "cta": {
+      "label": "Randevu Al",
+      "href": "https://wa.me/905551112233"
+    }
+  },
+  "contact": {
+    "phone": "0555 111 22 33",
+    "phoneIntl": "+905551112233",
+    "whatsapp": "https://wa.me/905551112233",
+    "whatsappMessage": "Randevu için yazın",
+    "email": "info@lumenbeauty.com",
+    "address": "Nispetiye Caddesi No:34, Etiler / İstanbul",
+    "instagram": "https://instagram.com/lumenbeauty",
+    "instagramHandle": "@lumenbeauty",
+    "mapEmbed": "https://www.google.com/maps?q=Nispetiye+Caddesi+No+34+Etiler+Istanbul&output=embed",
+    "hours": [
+      {
+        "day": "Pazartesi — Cuma",
+        "time": "10:00 — 20:00"
+      },
+      {
+        "day": "Cumartesi",
+        "time": "09:00 — 19:00"
+      },
+      {
+        "day": "Pazar",
+        "time": "11:00 — 17:00"
+      }
+    ]
+  },
+  "hero": {
+    "eyebrow": "Etiler · İstanbul",
+    "title": "Senin için,",
+    "titleAccent": "sana özel.",
+    "description": "Lumen Beauty'de saç, cilt ve bakım her ayrıntısı düşünülmüş bir ritüele dönüşür. Sessiz lüks, zamansız zarafet.",
+    "cta": {
+      "label": "WhatsApp ile Randevu",
+      "href": "https://wa.me/905551112233"
+    },
+    "secondaryCta": {
+      "label": "Hizmetleri Gör",
+      "href": "#hizmetler"
+    },
+    "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1400&q=85",
+    "imageAlt": "Lumen Beauty salon — editorial portre",
+    "marquee": [
+      "Saç & Renk",
+      "Cilt Bakımı",
+      "Gelin Makyajı",
+      "Manikür",
+      "Kaş Tasarımı",
+      "Keratin"
+    ]
+  },
+  "services": {
+    "eyebrow": "Hizmetlerimiz",
+    "title": "Bir ritüel,",
+    "titleAccent": "her detayda zarafet.",
+    "description": "Sekiz uzmanlık alanında, deneyimli ekibimizle yalnızca size özel bir bakım deneyimi sunuyoruz.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Saç Kesim & Şekillendirme",
+        "description": "Yüz hatlarına özel kesim, blow-out ve günlük şekillendirme.",
+        "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900&q=85"
+      },
+      {
+        "number": "02",
+        "title": "Boyama & Balyaj",
+        "description": "Doğal geçişler, balyaj, ombre ve sıcaklığı korunmuş tek renk uygulamalar.",
+        "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=900&q=85"
+      },
+      {
+        "number": "03",
+        "title": "Keratin & Saç Bakımı",
+        "description": "Keratin terapisi, botoks bakımı ve onarıcı saç ritüelleri.",
+        "image": "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=900&q=85"
+      },
+      {
+        "number": "04",
+        "title": "Gelin Saçı & Makyajı",
+        "description": "Provadan büyük güne, dayanıklı ve fotojenik düğün bakımları.",
+        "image": "https://images.unsplash.com/photo-1519415943484-9fa1873496d4?w=900&q=85"
+      },
+      {
+        "number": "05",
+        "title": "Profesyonel Makyaj",
+        "description": "Davet, çekim ve özel günler için cilt tonuna özel makyaj.",
+        "image": "https://images.unsplash.com/photo-1522337094846-8a818192de1f?w=900&q=85"
+      },
+      {
+        "number": "06",
+        "title": "Cilt Bakımı",
+        "description": "Cilt analizi, derin temizlik, peeling, nemlendirme ve LED terapi.",
+        "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=900&q=85"
+      },
+      {
+        "number": "07",
+        "title": "Manikür & Pedikür",
+        "description": "Klasik bakım, kalıcı oje, jel ve Japon manikür uygulamaları.",
+        "image": "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=900&q=85"
+      },
+      {
+        "number": "08",
+        "title": "Kaş Tasarımı & Epilasyon",
+        "description": "Kaş şekillendirme, laminasyon ve uzun ömürlü ağda uygulamaları.",
+        "image": "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=900&q=85"
+      }
+    ]
+  },
+  "packages": {
+    "eyebrow": "Öne Çıkan Paketler",
+    "title": "Hediye edilen zaman.",
+    "description": "Mevsim paketleri ve özel kombinasyonlar — sevdikleriniz için ya da kendinize bir mola.",
+    "items": [
+      {
+        "tag": "İmza Paket",
+        "title": "Lumen Ritüeli",
+        "duration": "3 saat",
+        "includes": [
+          "Cilt analizi & derin temizlik",
+          "Saç bakımı & blow-out",
+          "Klasik manikür"
+        ],
+        "price": "₺3.200",
+        "image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&q=85"
+      },
+      {
+        "tag": "Gelin",
+        "title": "Büyük Gün Paketi",
+        "duration": "Prova + 6 saat",
+        "includes": [
+          "Gelin saçı & makyaj provası",
+          "Düğün günü uygulama",
+          "Manikür & cilt parlatma"
+        ],
+        "price": "Talebe özel",
+        "image": "https://images.unsplash.com/photo-1525258946800-98cfd641d0de?w=1200&q=85"
+      },
+      {
+        "tag": "Mevsimsel",
+        "title": "Sonbahar Glow",
+        "duration": "2 saat",
+        "includes": [
+          "Vitamin C cilt bakımı",
+          "Kaş tasarımı",
+          "Saç maskesi"
+        ],
+        "price": "₺1.850",
+        "image": "https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=1200&q=85"
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Salon",
+    "title": "Sessiz lüksün",
+    "titleAccent": "perde arkası.",
+    "description": "Etiler'in kalbinde, doğal ışığa açılan iki katlı çalışma alanımız.",
+    "images": [
+      {
+        "src": "https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=1200&q=85",
+        "alt": "Salon iç mekan — bekleme alanı",
+        "aspect": "tall"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1631730486572-226d1f595b68?w=1200&q=85",
+        "alt": "Çalışma istasyonu",
+        "aspect": "wide"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=1200&q=85",
+        "alt": "Saç yıkama köşesi",
+        "aspect": "square"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=1200&q=85",
+        "alt": "Detay",
+        "aspect": "square"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1562322140-8baeececf3df?w=1200&q=85",
+        "alt": "Makyaj atölyesi",
+        "aspect": "tall"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=1200&q=85",
+        "alt": "Aydınlatma detayı",
+        "aspect": "wide"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Müşterilerimiz",
+    "title": "Sözleri,",
+    "titleAccent": "en zarif aynamız.",
+    "items": [
+      {
+        "quote": "Yıllardır gittiğim onlarca salondan sonra Lumen'i bulmak benim için bir keşifti. Hem renk hem de ortamın huzuru bambaşka.",
+        "name": "Selin A.",
+        "role": "Müşteri · 2 yıl"
+      },
+      {
+        "quote": "Gelin makyajı için tercih ettim, bütün gün ışıl ışıl kaldım. Foto çekimlerinde bile cilt dokum görünüyordu.",
+        "name": "Ezgi K.",
+        "role": "Gelin · 2026"
+      },
+      {
+        "quote": "Cilt bakımındaki detaya verdikleri özen başka bir seviyede. Her seansta cildim biraz daha iyiye gidiyor.",
+        "name": "Deniz Y.",
+        "role": "Müşteri · 1 yıl"
+      },
+      {
+        "quote": "Balyajı bu kadar doğal yapan bir yer bulmak çok zor. Üstelik müzikten kahveye her detay düşünülmüş.",
+        "name": "Aslı M.",
+        "role": "Müşteri"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Hakkımızda",
+    "title": "Işığı içeri",
+    "titleAccent": "davet eden bir mekan.",
+    "lead": "Lumen Beauty, güzelliği bir performans olarak değil — bir alışkanlık, bir sığınak olarak gören kadınlar için kuruldu.",
+    "image": "https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=1600&q=85",
+    "imageAlt": "Lumen Beauty salon iç mekan",
+    "story": [
+      "Lumen, 2019 yılında Etiler'de küçük bir atölye olarak doğdu. Kurucumuz, 15 yıllık sektör deneyiminin ardından gerçekten istediği şeyin yalnızca \"hizmet vermek\" değil, kadınların kendi başlarına kaldıkları o sessiz birkaç saati özenle koruyabilmek olduğunu fark etti.",
+      "Bugün iki katlı mekânımızda saç, cilt, makyaj ve bakım alanlarında dokuz kişilik bir ekip çalışıyor. Her randevu, sadece bir uygulama değil — bir nefes alma anı.",
+      "Yavaş zaman, doğal sonuç ve mahremiyet — üç temel ilkemiz hâlâ aynı."
+    ],
+    "philosophy": [
+      {
+        "title": "Yavaş zaman",
+        "description": "Randevular kısa tutulmaz. Cilt, saç ve bakım için gereken zamana saygı duyarız."
+      },
+      {
+        "title": "Doğal sonuç",
+        "description": "Her uygulama sizden bir parçaya dönüşmeli — abartısız, kalıcı, doğal."
+      },
+      {
+        "title": "Gizlilik",
+        "description": "Müşteri sayısını sınırlı tutarız. Salonumuzda asla kalabalık bir akış olmaz."
+      }
+    ],
+    "brandsEyebrow": "Kullandığımız Markalar",
+    "brandsTitle": "İyi sonuç,",
+    "brandsTitleAccent": "iyi ürünle başlar.",
+    "brandsDescription": "Ekibimiz yalnızca dermatolojik onaylı, kruelti-fri ve uzun süreli testten geçmiş profesyonel ürünleri kullanır.",
+    "brands": [
+      {
+        "name": "Kérastase",
+        "category": "Saç"
+      },
+      {
+        "name": "Olaplex",
+        "category": "Saç bakım"
+      },
+      {
+        "name": "Davines",
+        "category": "Saç"
+      },
+      {
+        "name": "Dermalogica",
+        "category": "Cilt"
+      },
+      {
+        "name": "La Roche-Posay",
+        "category": "Cilt"
+      },
+      {
+        "name": "Chanel Beauté",
+        "category": "Makyaj"
+      },
+      {
+        "name": "OPI",
+        "category": "Tırnak"
+      },
+      {
+        "name": "RefectoCil",
+        "category": "Kaş"
+      }
+    ]
+  },
+  "footer": {
+    "brand": "Lumen Beauty",
+    "tagline": "Senin için, sana özel.",
+    "columns": [
+      {
+        "title": "Site",
+        "links": [
+          {
+            "label": "Anasayfa",
+            "href": "/"
+          },
+          {
+            "label": "Hakkımızda",
+            "href": "/hakkimizda"
+          },
+          {
+            "label": "İletişim",
+            "href": "/iletisim"
+          }
+        ]
+      },
+      {
+        "title": "İletişim",
+        "links": [
+          {
+            "label": "0555 111 22 33",
+            "href": "tel:+905551112233"
+          },
+          {
+            "label": "info@lumenbeauty.com",
+            "href": "mailto:info@lumenbeauty.com"
+          },
+          {
+            "label": "@lumenbeauty",
+            "href": "https://instagram.com/lumenbeauty"
+          }
+        ]
+      }
+    ],
+    "address": "Nispetiye Caddesi No:34, Etiler / İstanbul"
+  }
+}
